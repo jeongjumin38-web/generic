@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>핀페시아 직구 제네릭팜 | 핀페시아 직구 | 에프페시아 직구 | 리벨서스 직구 | 인도 직구</title>
+  <meta name="description" content="핀페시아·에프페시아·리벨서스·성기능 인도 직구 안내 허브" />
+  <link rel="canonical" href="https://generic-pharms.example.workers.dev/" />
+  <link rel="alternate" type="application/rss+xml" title="제네릭팜 RSS" href="https://generic-pharms.example.workers.dev/rss.xml" />
+  <meta property="og:title" content="핀페시아 직구 제네릭팜 | 핀페시아 직구 | 에프페시아 직구 | 리벨서스 직구 | 인도 직구" />
+  <meta property="og:description" content="핀페시아·에프페시아·리벨서스·성기능 인도 직구 안내 허브" />
+  <meta property="og:url" content="https://generic-pharms.example.workers.dev/" />
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --text: #14202b;
+      --muted: #52606d;
+      --line: #d9e2ec;
+      --accent: #1d4e89;
+      --accent-dark: #13355e;
+      --accent-soft: #e6eff8;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
+    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 800; font-size: 1.08rem; }
+    .brand-dot { width: 11px; height: 11px; border-radius: 3px; background: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+    nav { display: flex; gap: 18px; font-size: 0.94rem; color: var(--muted); }
+    nav a:hover, nav a.active { color: var(--accent-dark); font-weight: 700; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 9px 16px; border-radius: 8px; font-weight: 700; font-size: 0.9rem; border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-outline { background: var(--surface); color: var(--text); border-color: var(--line); }
+    .mobile-quick-nav { display: none; }
+    .hero { padding: 32px 0 18px; }
+    .hero-box {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 30px 26px;
+      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 24px; align-items: center;
+    }
+    .badge {
+      display: inline-block; padding: 4px 10px; border-radius: 6px;
+      background: var(--accent-soft); color: var(--accent-dark); font-size: 0.8rem; font-weight: 700; margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em; line-height: 1.25; }
+    .lead { margin: 0 0 18px; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .showcase {
+      background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 14px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+    }
+    .shot { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px; text-align: center; }
+    .shot img { width: 100%; height: 84px; object-fit: contain; display: block; margin: 0 auto 6px; }
+    .shot span { font-size: 0.78rem; font-weight: 700; color: var(--text); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 20px 0 24px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 24px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+    .card-thumb { width: 100%; height: 120px; object-fit: contain; background: var(--bg); border-radius: 8px; padding: 8px; margin-bottom: 12px; display: block; }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card p, .card li { margin: 0; color: var(--muted); font-size: 0.93rem; }
+    .card ul { padding-left: 18px; margin-top: 8px; }
+    .banner {
+      background: var(--accent-soft); border: 1px solid #c6d8ec; border-radius: var(--radius);
+      padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+      margin: 22px 0;
+    }
+    .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin: 18px 0 22px; }
+    table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 0.92rem; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
+    th { background: var(--accent-soft); font-weight: 700; }
+    .row-thumb { width: 52px; height: 40px; object-fit: contain; background: var(--bg); border-radius: 6px; padding: 3px; }
+    details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 15px 18px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin: 8px 0 0; color: var(--muted); font-size: 0.93rem; }
+    .check-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; font-size: 0.93rem; color: var(--muted); }
+    footer { margin-top: 40px; padding: 28px 0 60px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; }
+    .f-links { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 10px; }
+    @media (max-width: 860px) {
+      .hero-box { grid-template-columns: 1fr; }
+      nav { display: none; }
+      .mobile-quick-nav {
+        display: flex; gap: 8px; overflow-x: auto; padding: 8px 16px 10px;
+        background: var(--surface); border-top: 1px solid var(--line); scrollbar-width: none;
+      }
+      .mobile-quick-nav::-webkit-scrollbar { display: none; }
+      .mobile-quick-nav a {
+        flex: 0 0 auto; padding: 6px 12px; border-radius: 999px;
+        font-size: 0.84rem; font-weight: 600; color: var(--muted); background: var(--bg); white-space: nowrap;
+      }
+      .mobile-quick-nav a.active { background: var(--accent); color: #fff; }
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a class="brand" href="/index.html"><span class="brand-dot" aria-hidden="true"></span><span>제네릭팜</span></a>
+      <nav><a href="/index.html" class="active">홈</a> <a href="/catalog.html">카테고리</a> <a href="/guide.html">이용가이드</a> <a href="/faq.html">FAQ</a></nav>
+      <a class="btn btn-primary" href="https://generic-pharms.com" target="_blank" rel="noopener noreferrer">generic-pharms.com 방문</a>
+    </div>
+    <div class="mobile-quick-nav" aria-label="메뉴"><a href="/index.html" class="active">홈</a> <a href="/catalog.html">카테고리</a> <a href="/guide.html">이용가이드</a> <a href="/faq.html">FAQ</a></div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-box">
+        <div>
+          <span class="badge">핀페시아 · 에프페시아 · 리벨서스 · ED 인도 직구 안내</span>
+          <h1>제네릭팜에서 한눈에 보는<br />인도 직구 핵심 가이드</h1>
+          <p class="lead">탈모 관리, 대사·체중 관리, 성기능 개선 품목까지 목적지 이동 전에 성분·규격·확인 포인트를 미리 비교할 수 있는 4메뉴 허브입니다.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://generic-pharms.com" target="_blank" rel="noopener noreferrer">generic-pharms.com 바로가기</a>
+            <a class="btn btn-outline" href="/catalog.html">카테고리 둘러보기</a>
+            <a class="btn btn-outline" href="/guide.html">이용가이드 보기</a>
+          </div>
+        </div>
+        <div class="showcase">
+          <div class="shot"><img src="images/finpecia.jpg" alt="핀페시아 1mg" /><br /><span>핀페시아</span></div>
+          <div class="shot"><img src="images/fpecia.jpg" alt="에프페시아 1mg" /><br /><span>에프페시아</span></div>
+          <div class="shot"><img src="images/rybelsus.jpg" alt="리벨서스" /><br /><span>리벨서스</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid-3">
+      <div class="card">
+        <img class="card-thumb" src="images/finpecia.jpg" alt="핀페시아 1mg" />
+        <h3>핀페시아 1mg</h3>
+        <p>피나스테리드 1mg 계열 대표 품목. 제조사·블리스터 단위와 복용 기준을 확인하세요.</p>
+      </div>
+      <div class="card">
+        <img class="card-thumb" src="images/fpecia.jpg" alt="에프페시아 1mg" />
+        <h3>에프페시아 1mg</h3>
+        <p>동일 성분 계열 대조용 품목. 패키지 표기 및 수량 구성을 함께 비교합니다.</p>
+      </div>
+      <div class="card">
+        <img class="card-thumb" src="images/rybelsus.jpg" alt="리벨서스" />
+        <h3>리벨서스 (3·7·14mg)</h3>
+        <p>경구 세마글루타이드 계열 안내. 용량 단계별 표기와 보관 조건을 먼저 점검하세요.</p>
+      </div>
+    </div>
+
+    <div class="banner">
+      <div>
+        <strong>전체 카테고리 및 성기능(ED) 품목 확인</strong>
+        <p style="margin:4px 0 0;color:var(--muted);font-size:0.93rem;">탈모·대사 품목 외 실데나필·타다라필 계열 구성을 카테고리 탭과 목적지에서 확인하세요.</p>
+      </div>
+      <a class="btn btn-primary" href="/catalog.html">카테고리 보기</a>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="f-links">
+        <a href="/index.html">홈</a>
+        <a href="/catalog.html">카테고리</a>
+        <a href="/guide.html">이용가이드</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="https://generic-pharms.com" target="_blank" rel="noopener noreferrer">generic-pharms.com</a>
+      </div>
+      <p>본 사이트는 <strong>generic-pharms.com</strong> 안내를 위한 정보 허브이며, 실제 주문·정책·재고는 목적지 사이트 기준을 따릅니다.</p>
+      <p>© 2026 제네릭팜</p>
+    </div>
+  </footer>
+</body>
+</html>

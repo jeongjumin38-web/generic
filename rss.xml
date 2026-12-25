@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>핀페시아 직구 제네릭팜 | 핀페시아 직구 | 에프페시아 직구 | 리벨서스 직구 | 인도 직구</title>
+    <link>https://generic-pharms.example.workers.dev/</link>
+    <description>generic-pharms.com 홍보 및 안내 랜딩페이지 피드</description>
+    <language>ko</language>
+    <atom:link href="https://generic-pharms.example.workers.dev/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>카테고리 안내 (탈모·리벨서스·성기능)</title>
+      <link>https://generic-pharms.example.workers.dev/catalog.html</link>
+      <guid isPermaLink="true">https://generic-pharms.example.workers.dev/catalog.html</guid>
+      <description>핀페시아, 에프페시아, 리벨서스, ED 계열 요약</description>
+    </item>
+  </channel>
+</rss>
