@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://generic.nakh8201.workers.dev/sitemap.xml
+Sitemap: https://gpharm.win/sitemap.xml
